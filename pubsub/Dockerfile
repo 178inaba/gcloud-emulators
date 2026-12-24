@@ -1,4 +1,4 @@
-FROM gcr.io/google.com/cloudsdktool/google-cloud-cli:596.0.1-emulators
+FROM gcr.io/google.com/cloudsdktool/google-cloud-cli:596.0.2-emulators
 
 EXPOSE 8085
 
